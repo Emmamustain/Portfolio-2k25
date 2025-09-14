@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>http://localhost:3000</id>
+    <title>Blogs</title>
+    <updated>2025-09-14T14:01:43.650Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="http://localhost:3000"/>
+    <link rel="self" href="http://localhost:3000/atom.xml"/>
+    <subtitle>Hey! I am RDS (Rudro Dip Sarker), and its my personal blog where I share my learnings, experiences, and thoughts on different topics. I mostly talk about tech, but I don't have any specific niche.  I write about whatever I find interesting. I hope you will find my blogs helpful. Happy reading!</subtitle>
+    <logo>http://localhost:3000/logo.png</logo>
+    <icon>http://localhost:3000/favicon.png</icon>
+    <rights>All rights reserved 2025, EmmaMustain</rights>
+</feed>
